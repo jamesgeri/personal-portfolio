@@ -1,0 +1,55 @@
+:root {
+  /* Desk surface — warm matte travertine / architectural linen */
+  --desk-bg-light: #efeae1;
+  --desk-bg-mid: #e4ddd1;
+  --desk-bg-edge: #d3c9b9;
+  --desk-ink: #3c362e;
+  --desk-ink-muted: #6f665a;
+
+  /* Paper & board */
+  --paper-sheet: #faf7f0;
+  --paper-sheet-warm: #f5f0e5;
+  --paper-inside-cover: #f1ece0;
+  --paper-card: #fffdf8;
+  --paper-edge-line: rgba(112, 99, 82, 0.19);
+
+  /* Classic composition notebook rulings */
+  --rule-blue: rgba(93, 130, 174, 0.23);
+  --rule-header: rgba(82, 118, 160, 0.36);
+  --margin-rose: rgba(196, 98, 104, 0.34);
+  --rule-step: 25px;
+
+  /* Editorial & stationery inks */
+  --ink-primary: #1d2228;
+  --ink-secondary: #434b54;
+  --ink-muted: #67707a;
+  --ink-fountain: #1c3554;
+  --ink-forest: #275340;
+  --ink-ochre: #8c6026;
+  --ink-burgundy: #752d35;
+
+  /* Subtle wash highlights (never neon) */
+  --wash-navy: rgba(36, 59, 85, 0.08);
+  --wash-green: rgba(44, 89, 70, 0.09);
+  --wash-amber: rgba(176, 130, 58, 0.13);
+
+  /* Binding & cover */
+  --spine-black: #17181b;
+  --spine-sheen: #26282d;
+  --cover-corner: 12px;
+  --spine-corner: 2px;
+
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-hand: 'Caveat', 'Bradley Hand', cursive;
+
+  /* Responsive notebook physical dimensions (1 : 1.30 composition proportions) */
+  --page-h: clamp(500px, min(74dvh, 55vw), 660px);
+  --page-w: calc(var(--page-h) * 0.768);
+  --book-w: calc(var(--page-w) * 2);
+
+  /* Focus ring */
+  --focus-ring: #1c3554;
+}
