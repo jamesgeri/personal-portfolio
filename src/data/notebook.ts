@@ -140,8 +140,8 @@ export const NOTEBOOK_CONTENT: NotebookContent = {
     quickReference: [
       { label: 'Background', value: 'Finance & Analysis' },
       { label: 'Focus', value: 'Projects, Systems & Strategy' },
-      { label: 'Location', value: 'United States [Placeholder]' },
-      { label: 'Edition', value: 'Working Draft · 2026' },
+      { label: 'Location', value: 'Los Angeles, CA' },
+      { label: 'Edition', value: '2027' },
     ],
     colophonNote:
       'A working composition notebook of background notes, selected projects, and open threads.',
@@ -151,8 +151,8 @@ export const NOTEBOOK_CONTENT: NotebookContent = {
     sectionLabel: '01 / PROFILE',
     heading: 'James Geri',
     tagline: 'Finance roots, builder instincts, and a bias for clear models.',
-    paragraphs: [
-      'Placeholder bio — trained in finance and drawn to the intersection of analytical rigor and practical building. I enjoy unpacking messy systems, structuring transparent assumptions, and turning research into tools and projects people can genuinely use.',
+    paragraphs: [I'm a finance and operations professional based in Los Angeles with over nine years of experience across financial planning, business analysis, and operations. My background spans public accounting and the consumer brand space, where I've worked closely with leadership to manage financial performance, improve operations, and support business growth.',
+                 'I enjoy working at the intersection of finance and strategy, using data and financial insights to solve problems, identify opportunities, and help businesses make better decisions. I'm particularly interested in investing, tech, and building businesses.',
       'This notebook holds a concise set of representative projects, career notes, and ways to reach me. Every section is a living draft meant to stay clear, useful, and easy to flip through.',
     ],
     ledger: [
