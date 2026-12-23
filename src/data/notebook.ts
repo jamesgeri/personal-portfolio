@@ -244,7 +244,7 @@ export const NOTEBOOK_CONTENT: NotebookContent = {
       scope: 'Analysis · Editorial',
       status: 'Published Notes',
       summary: [
-        'Placeholder project writeup — a collection of concise industry notes examining unit economics, pricing power, and capital efficiency across overlooked niche businesses.',
+        'A collection of concise industry notes examining unit economics, pricing power, and capital efficiency across overlooked niche businesses.',
         'Each brief distills filings and primary conversations into a single visual spread: capital cycle, margin structure, and the handful of variables that genuinely govern durability.',
       ],
       highlights: [
